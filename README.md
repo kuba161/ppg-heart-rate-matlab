@@ -33,7 +33,7 @@ Każda metoda na własnym pokryciu względem PULSE:
 Najważniejsze obserwacje:
 
 - FFT bez kryterium jakości zawsze zwraca jakąś wartość – przy długich artefaktach są to grube błędy (np. 42 bpm = dolna granica pasma). Kryterium Q zmniejsza RMSE z 3,21 do 1,21 bpm.
-- Obie metody są bliżej HR z EKG niż pulsu z monitora, który jest uśredniany i zaokrąglany do 1 bpm.
+- Obie metody są średnio bliżej HR z EKG niż pulsu z monitora, który jest uśredniany i zaokrąglany do 1 bpm.
 - Przy nieregularnych pobudzeniach puls z PPG jest niższy niż HR z EKG – część pobudzeń nie daje fali tętna (deficyt tętna).
 
 ## Struktura repozytorium
