@@ -42,7 +42,7 @@ Najważniejsze obserwacje:
 ├── krok1_analiza.m      wczytanie danych, analiza wstępna, zapis dane.mat
 ├── krok2_filtracja.m    filtry IIR i FIR, charakterystyki, sygnał i widmo przed/po filtracji
 ├── krok3_piki.m         metoda pików (wersja 2)
-├── krok3_piki_v1.m     metoda pików – wersja 1 (przed usprawnieniami, do porównania)
+├── krok3_piki_v1.m      metoda pików – wersja 1 (przed usprawnieniami, do porównania)
 ├── krok4_fft.m          metoda FFT w oknie przesuwnym, spektrogramy
 ├── krok5_porownanie.m   FFT z kryterium jakości Q, porównanie z PULSE i HR z EKG
 ├── data/                pliki CSV z bazy BIDMC (nie są w repozytorium – patrz data/README.md)
