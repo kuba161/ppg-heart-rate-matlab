@@ -1,0 +1,13 @@
+# Dane z bazy BIDMC (pobierane osobno, patrz data/README.md)
+data/*.csv
+# Pliki pośrednie MATLAB-a
+*.mat
+*.asv
+*.autosave
+slprj/
+# Pliki systemowe
+.DS_Store
+Thumbs.db
+desktop.ini
+# Pliki tymczasowe Office
+~$*
