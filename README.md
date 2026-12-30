@@ -47,17 +47,19 @@ Najważniejsze obserwacje:
 ├── krok5_porownanie.m   FFT z kryterium jakości Q, porównanie z PULSE i HR z EKG
 ├── krok6_parametry.m    badanie wpływu parametrów filtru, okna FFT i progu Q na błąd
 ├── krok7_zestawienie.m  tabela zbiorcza i wykres MAE dla 10 nagrań (piki, FFT+Q 10 s i 20 s)
+├── wykresy_sprawozdanie.m  rysunki 1–9 do sprawozdania (korzysta z dane.mat po krokach 1–3)
 │
-│   Funkcje używane w krokach 6 i 7:
+│   Funkcje używane w krokach 6 i 7 oraz w wykresy_sprawozdanie.m:
 ├── filtr_ppg.m          filtracja pasmowa sygnału PPG (IIR lub FIR)
 ├── puls_piki.m          puls metodą pików
-├── puls_fft.m           puls metodą FFT z kryterium jakości Q
+├── puls_fft.m           puls metodą FFT z kryterium jakości Q (zwraca też Q i środki okien tc)
 ├── bledy.m              MAE, RMSE i pokrycie względem referencji
 │
 ├── data/                pliki CSV z bazy BIDMC (nie są w repozytorium – patrz data/README.md)
 ├── results/             wykresy (PNG) i tabela zbiorcza (CSV), m.in.:
 │   ├── krok7_tabela_zbiorcza.csv   MAE, RMSE i pokrycie dla każdego nagrania oraz średnie
-│   └── krok7_mae_pacjenci.png      MAE względem PULSE i HR z EKG dla każdego nagrania
+│   ├── krok7_mae_pacjenci.png      MAE względem PULSE i HR z EKG dla każdego nagrania
+│   └── rys01_*.png … rys09_*.png   rysunki do sprawozdania (opis w results/README.md)
 └── docs/                konspekt i raporty (PDF)
 ```
 
