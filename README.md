@@ -4,7 +4,7 @@ Projekt z przedmiotu **Przetwarzanie sygnałów** (Politechnika Warszawska, Wydz
 Puls wyznaczam z optycznego sygnału fotopletyzmograficznego (PPG) dwiema metodami cyfrowego
 przetwarzania sygnałów i porównuję je z pomiarem z monitora oraz z HR z EKG.
 
-**Status:** w trakcie – gotowe kroki 1–5 z 8 (cały łańcuch przetwarzania działa dla 10 pacjentów).
+**Status:** w trakcie – gotowe kroki 1–6 z 8 (cały łańcuch przetwarzania działa dla 10 pacjentów).
 
 ## Metody
 
@@ -45,6 +45,14 @@ Najważniejsze obserwacje:
 ├── krok3_piki_v1.m      metoda pików – wersja 1 (przed usprawnieniami, do porównania)
 ├── krok4_fft.m          metoda FFT w oknie przesuwnym, spektrogramy
 ├── krok5_porownanie.m   FFT z kryterium jakości Q, porównanie z PULSE i HR z EKG
+├── krok6_parametry.m    badanie wpływu parametrów filtru, okna FFT i progu Q na błąd
+│
+│   Funkcje używane w kroku 6:
+├── filtr_ppg.m          filtracja pasmowa sygnału PPG (IIR lub FIR)
+├── puls_piki.m          puls metodą pików
+├── puls_fft.m           puls metodą FFT z kryterium jakości Q
+├── bledy.m              MAE, RMSE i pokrycie względem referencji
+│
 ├── data/                pliki CSV z bazy BIDMC (nie są w repozytorium – patrz data/README.md)
 ├── results/             wykresy (PNG)
 └── docs/                konspekt i raporty (PDF)
