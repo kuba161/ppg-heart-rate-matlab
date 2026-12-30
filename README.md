@@ -4,7 +4,7 @@ Projekt z przedmiotu **Przetwarzanie sygnałów** (Politechnika Warszawska, Wydz
 Puls wyznaczam z optycznego sygnału fotopletyzmograficznego (PPG) dwiema metodami cyfrowego
 przetwarzania sygnałów i porównuję je z pomiarem z monitora oraz z HR z EKG.
 
-**Status:** w trakcie – gotowe kroki 1–6 z 8 (cały łańcuch przetwarzania działa dla 10 pacjentów).
+**Status:** w trakcie – gotowe kroki 1–7 z 8 (cały łańcuch przetwarzania działa dla 10 pacjentów).
 
 ## Metody
 
@@ -46,15 +46,18 @@ Najważniejsze obserwacje:
 ├── krok4_fft.m          metoda FFT w oknie przesuwnym, spektrogramy
 ├── krok5_porownanie.m   FFT z kryterium jakości Q, porównanie z PULSE i HR z EKG
 ├── krok6_parametry.m    badanie wpływu parametrów filtru, okna FFT i progu Q na błąd
+├── krok7_zestawienie.m  tabela zbiorcza i wykres MAE dla 10 nagrań (piki, FFT+Q 10 s i 20 s)
 │
-│   Funkcje używane w kroku 6:
+│   Funkcje używane w krokach 6 i 7:
 ├── filtr_ppg.m          filtracja pasmowa sygnału PPG (IIR lub FIR)
 ├── puls_piki.m          puls metodą pików
 ├── puls_fft.m           puls metodą FFT z kryterium jakości Q
 ├── bledy.m              MAE, RMSE i pokrycie względem referencji
 │
 ├── data/                pliki CSV z bazy BIDMC (nie są w repozytorium – patrz data/README.md)
-├── results/             wykresy (PNG)
+├── results/             wykresy (PNG) i tabela zbiorcza (CSV), m.in.:
+│   ├── krok7_tabela_zbiorcza.csv   MAE, RMSE i pokrycie dla każdego nagrania oraz średnie
+│   └── krok7_mae_pacjenci.png      MAE względem PULSE i HR z EKG dla każdego nagrania
 └── docs/                konspekt i raporty (PDF)
 ```
 
@@ -62,8 +65,8 @@ Najważniejsze obserwacje:
 
 1. Pobierz dane według instrukcji w [`data/README.md`](data/README.md).
 2. W MATLAB-ie ustaw folder repozytorium jako bieżący (Current Folder).
-3. Uruchom skrypty po kolei: `krok1_analiza` → `krok2_filtracja` → `krok3_piki` → `krok4_fft` → `krok5_porownanie`.
-   Każdy krok zapisuje wyniki do `dane.mat`, z którego korzysta następny.
+3. Uruchom skrypty po kolei: `krok1_analiza` → `krok2_filtracja` → `krok3_piki` → `krok4_fft` → `krok5_porownanie` → `krok6_parametry` → `krok7_zestawienie`.
+   Kroki 1–5 zapisują wyniki do `dane.mat`, z którego korzystają następne; kroki 6 i 7 zapisują wyniki do osobnych plików `.mat` oraz do `results/`.
 
 Wymagania: MATLAB z **Signal Processing Toolbox**.
 

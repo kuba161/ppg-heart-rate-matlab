@@ -17,3 +17,6 @@ Tam, gdzie pokazano czterech pacjentów, są to nagrania 07, 09, 04 i 10.
 | 4 | [krok4_2_puls_porownanie_metod.png](krok4_2_puls_porownanie_metod.png) | puls z metody pików i FFT na tle PULSE |
 | 5 | [krok5_1_puls_w_czasie_porownanie.png](krok5_1_puls_w_czasie_porownanie.png) | piki i FFT+Q na tle PULSE i HR z EKG |
 | 5 | [krok5_2_wskaznik_jakosci_q.png](krok5_2_wskaznik_jakosci_q.png) | wskaźnik jakości Q z progiem 0,5 |
+| 6 | [krok6_parametry.png](krok6_parametry.png) | wpływ parametrów filtru, długości okna FFT i progu Q na MAE względem PULSE (średnia dla 10 pacjentów) |
+| 7 | [krok7_tabela_zbiorcza.csv](krok7_tabela_zbiorcza.csv) | tabela zbiorcza: MAE, RMSE i pokrycie dla każdego nagrania oraz średnie |
+| 7 | [krok7_mae_pacjenci.png](krok7_mae_pacjenci.png) | MAE względem PULSE i HR z EKG dla każdego nagrania |
